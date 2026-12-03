@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:10:51.958Z",
+  "generatedAt": "2026-12-03T09:15:08.367Z",
   "count": 136,
   "recipes": [
     {
@@ -11197,8 +11197,8 @@
       "suggested": [
         "CO078",
         "CO054",
-        "CO055",
         "CO047",
+        "CO055",
         "LU003"
       ]
     },
@@ -12983,6 +12983,96 @@
       ]
     },
     {
+      "id": "CO047",
+      "brand": "坊っちゃん",
+      "name": "明太ポテサラ",
+      "furigana": "メンタイポテサラ",
+      "category": "調理",
+      "time": "1時間半",
+      "yieldAmt": null,
+      "yieldUnit": "",
+      "appOrder": 83,
+      "ingredients": [
+        {
+          "label": "仕込み_サラダベース",
+          "amt": "20",
+          "unit": "g",
+          "linkId": ""
+        },
+        {
+          "label": "仕込み_明太ポテサラ",
+          "amt": "80",
+          "unit": "g",
+          "linkId": ""
+        },
+        {
+          "label": "パセリ",
+          "amt": "適量",
+          "unit": "",
+          "linkId": ""
+        }
+      ],
+      "allergens": [],
+      "steps": [
+        {
+          "text": "お皿を用意する",
+          "note": false
+        },
+        {
+          "text": "お皿にサラダベースを盛る",
+          "note": false
+        },
+        {
+          "text": "仕込んだポテサラをディッシャーで抜いて盛る",
+          "note": false
+        },
+        {
+          "text": "パセリを軽く振って完成",
+          "note": false
+        }
+      ],
+      "media": [
+        {
+          "type": "料理写真",
+          "url": "完成写真URL貼り付け"
+        },
+        {
+          "type": "お皿写真",
+          "url": "お皿写真URL貼り付け"
+        },
+        {
+          "type": "工程写真",
+          "url": "調理工程写真URL①貼り付け"
+        },
+        {
+          "type": "動画",
+          "url": "動画URL貼り付け"
+        },
+        {
+          "type": "PDF",
+          "url": "調理工程分解写真pdfのURLを入力"
+        },
+        {
+          "type": "工程写真",
+          "url": "調理工程写真URL②貼り付け"
+        },
+        {
+          "type": "工程写真",
+          "url": "調理工程写真URL③貼り付け"
+        }
+      ],
+      "plating": [],
+      "related": [],
+      "comments": [],
+      "suggested": [
+        "CO078",
+        "CO055",
+        "CO046",
+        "CO054",
+        "CO058"
+      ]
+    },
+    {
       "id": "CO055",
       "brand": "坊っちゃん",
       "name": "明太ポテトピザ",
@@ -13014,7 +13104,7 @@
         {
           "label": "パセリ",
           "amt": "適量",
-          "unit": "0.2",
+          "unit": "",
           "linkId": ""
         }
       ],
@@ -13083,96 +13173,6 @@
         "CO056",
         "CO058",
         "CO078"
-      ]
-    },
-    {
-      "id": "CO047",
-      "brand": "坊っちゃん",
-      "name": "明太ポテサラ",
-      "furigana": "メンタイポテサラ",
-      "category": "調理",
-      "time": "1時間半",
-      "yieldAmt": null,
-      "yieldUnit": "",
-      "appOrder": 83,
-      "ingredients": [
-        {
-          "label": "仕込み_サラダベース",
-          "amt": "20",
-          "unit": "g",
-          "linkId": ""
-        },
-        {
-          "label": "仕込み_明太ポテサラ",
-          "amt": "80",
-          "unit": "g",
-          "linkId": ""
-        },
-        {
-          "label": "パセリ",
-          "amt": "適量",
-          "unit": "0.2",
-          "linkId": ""
-        }
-      ],
-      "allergens": [],
-      "steps": [
-        {
-          "text": "お皿を用意する",
-          "note": false
-        },
-        {
-          "text": "お皿にサラダベースを盛る",
-          "note": false
-        },
-        {
-          "text": "仕込んだポテサラをディッシャーで抜いて盛る",
-          "note": false
-        },
-        {
-          "text": "パセリを軽く振って完成",
-          "note": false
-        }
-      ],
-      "media": [
-        {
-          "type": "料理写真",
-          "url": "完成写真URL貼り付け"
-        },
-        {
-          "type": "お皿写真",
-          "url": "お皿写真URL貼り付け"
-        },
-        {
-          "type": "工程写真",
-          "url": "調理工程写真URL①貼り付け"
-        },
-        {
-          "type": "動画",
-          "url": "動画URL貼り付け"
-        },
-        {
-          "type": "PDF",
-          "url": "調理工程分解写真pdfのURLを入力"
-        },
-        {
-          "type": "工程写真",
-          "url": "調理工程写真URL②貼り付け"
-        },
-        {
-          "type": "工程写真",
-          "url": "調理工程写真URL③貼り付け"
-        }
-      ],
-      "plating": [],
-      "related": [],
-      "comments": [],
-      "suggested": [
-        "CO078",
-        "CO055",
-        "CO046",
-        "CO054",
-        "CO058"
       ]
     },
     {
